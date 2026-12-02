@@ -82,6 +82,7 @@ End
 <img width="632" height="613" alt="image" src="https://github.com/user-attachments/assets/1a2226df-cb4b-4073-8fe1-3f6c25b9644d" />
 
 ## 2. Saved Notepad File
+<img width="1120" height="641" alt="image" src="https://github.com/user-attachments/assets/acb53fc4-1fdb-492f-be61-20c52f40fb25" />
 <img width="917" height="185" alt="image" src="https://github.com/user-attachments/assets/43b6dcaf-b94d-4b42-962e-7d9cc54b0417" />
 
 
