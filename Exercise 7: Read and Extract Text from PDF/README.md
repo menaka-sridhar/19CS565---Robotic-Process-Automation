@@ -104,9 +104,10 @@ Verify that the extracted text matches the content of the PDF file.
 
 ## 2. Extracted Text File Output:
 
-<img width="1042" height="890" alt="image" src="https://github.com/user-attachments/assets/31025cd7-651b-404e-a121-3a064d64f779" />
+<img width="432" height="318" alt="image" src="https://github.com/user-attachments/assets/0ee5542f-2937-4b48-8a6f-50f98f559bed" />
 
-<img width="512" height="465" alt="image" src="https://github.com/user-attachments/assets/373011ec-7948-4d88-88d6-b97cc1dd0ffd" />
+<img width="246" height="272" alt="image" src="https://github.com/user-attachments/assets/8900c751-926c-4684-af97-557203669663" />
+
 
 # RESULT:
 
